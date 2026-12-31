@@ -1,0 +1,7 @@
+﻿Package {
+    name: "openvideob"
+    version: "0.1.0"
+    entry: "openvideob.main"
+    caps: [.Clock, .Env, .Fs, .Process, .Stdio]
+    deps: [Dep { name: "mcp", source: .Blood }, Dep { name: "mcp.stdio", source: .Blood, caps: [.Stdio] }]
+}
