@@ -16,6 +16,44 @@ Funciona por `stdio` (JSON-RPC MCP) y está pensado para integrarse con OpenCode
 - Reanuda o cancela (`resume_video`, `cancel_video`)
 - Auto-instala dependencias necesarias al usarse (`setup` automático + herramienta `setup`)
 
+
+## Capturas (flujo real)
+
+### 1. Inicio de la app de Historias 3D
+La UI donde se pega el guion para generar el v?deo.
+
+![Inicio](docs/capturas/01-inicio.png)
+
+### 2. Guion pegado
+Ejemplo de guion corto listo para comprobar.
+
+![Guion pegado](docs/capturas/02-guion-pegado.png)
+
+### 3. Comprobaci?n del guion
+El sistema detecta t?tulo, duraci?n, planos, personajes y avisos.
+
+![Comprobaci?n](docs/capturas/03-comprobacion.png)
+
+### 4. Opciones de generaci?n
+Selecci?n de voz, velocidad, calidad, formato y subt?tulos.
+
+![Opciones](docs/capturas/04-opciones-voz.png)
+
+### 5. Render en marcha
+Estado de progreso durante la creaci?n del v?deo.
+
+![Render en marcha](docs/capturas/08-render-en-marcha.png)
+
+### 6. Resultado final
+Salida con v?deo, miniaturas, subt?tulos y cap?tulos.
+
+![Resultado final](docs/capturas/07-resultado-final.png)
+
+### 7. Frame real del v?deo generado
+Frame extra?do del MP4 generado en una prueba real con OpenVideoB.
+
+![Frame real](docs/capturas/09-video-real-frame.png)
+
 ---
 
 ## Requisitos
